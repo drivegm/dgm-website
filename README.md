@@ -25,6 +25,10 @@ The Drive Growth Management website, published with GitHub Pages.
 2. From the repo root, run `node tools/render.js`.
 3. Commit and push. GitHub Pages republishes in about a minute.
 
+## Hosting
+
+Live on Cloudflare (account support@drivecx.com), Worker **dgm-website**, connected to GitHub repo DevDcx/dgm-website. Every push to `main` deploys automatically in 1 to 2 minutes. Check Cloudflare: dgm-website, Deployments if a push doesn't show up.
+
 ## Going live on drivegrowthmanagement.com
 
 Do this only after the pages look right on the GitHub preview address (`https://<account>.github.io/dgm-website/`).

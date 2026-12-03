@@ -45,8 +45,8 @@ const pages = {
   },
   'Values.dc.html': {
     out: 'what-we-stand-for/index.html', depth: 1,
-    title: 'What We Stand For | Our Values, Our Approach to AI and Our 2% Climate Commitment | Drive Growth Management',
-    description: 'Drive Growth Management gives 2% of top-line revenue to organizations cleaning up the oceans and managing climate change, and uses AI to strengthen the human connections that grow your business.',
+    title: 'What We Stand For | Profit Follows Relationships | Drive Growth Management',
+    description: 'Profit follows relationships. Why Drive Growth Management exists, the beliefs we want to change in retail, our values and our approach to AI.',
   },
   'Roundtable.dc.html': {
     out: 'roundtables/index.html', depth: 1,
@@ -55,8 +55,8 @@ const pages = {
   },
   'Brand.dc.html': {
     out: 'brand-growth-strategy/index.html', depth: 1,
-    title: 'Brand Growth Strategy MasterClass | Compete on Customer Care, Not Price | Drive Growth Management',
-    description: 'A half-day intensive for owners of multi-unit pharmacy, retail and service chains. Build your Brand Growth Strategy and compete on customer care, not price.',
+    title: 'Profit Growth Strategy Masterclass | Compete on Customer Care, Not Price | Drive Growth Management',
+    description: 'A half-day intensive for owners of multi-unit pharmacy, retail and service chains. Build your Profit Growth Strategy and compete on customer care, not price.',
   },
   'Blog.dc.html': {
     out: 'blog/index.html', depth: 1,

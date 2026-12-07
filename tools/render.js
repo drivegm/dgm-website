@@ -95,6 +95,7 @@ const clientIndustries = [
 // Uploaded design images -> files in images/
 const blobs = {
   '040850abb18a406d4deb8022376b1a60': 'dgm-logo-mark.png',
+  'd1be0000000000000000000000000001': 'drive-bi-logo-white.png',
   'cb445564c037dc315830ca6a90b4771d': 'rrg-standing-trim.jpg',
   'a43647dbc8d12d0627de166138198808': 'rrg-books.jpg',
   '2f3118ce031bdcd7ba8ef5ee2cf1d96b': 'growth-flywheel-v3.png',

@@ -276,7 +276,7 @@ a{color:#3873AF}a:hover{color:#2A4252}
 <p style="margin: 0; font-size: 16px; line-height: 1.55">A 12-week self-study course for your store managers to make every store your best store. It builds the accelerator around your Brand Growth Strategy, driver by driver, and includes a download of Radical Retail Growth.</p>
 <p style="margin: -6px 0 0; font-size: 13.5px; line-height: 1.5; opacity: .85">Credited in full toward the Pilot if you upgrade within 30 days.</p>
 <dl style="margin: 4px 0 0; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #E1E6EB; padding-top: 16px">
-<div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Software</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">Not included. GrowthPulseIQ can be added per module, per store, per month.</dd></div>
+<div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Software</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">Not included. GrowthPulseIQ can be added per module, per store, per month.</dd><dd style="margin: 8px 0 0; font-size: 15px; line-height: 1.5">Customer Pulse $99 · Team Pulse $99 · Marketing Pulse $149 · Profit Pulse $149 · all four $496. Jane, your AI Growth Coach, is included with every module. Add-ons: Customer Service Manager $99, POS Connect $99, Order Pickup Manager $49, Payment App $9 per device.</dd></div>
 <div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Support</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">24-hour email support.</dd></div>
 <div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Guarantee</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5; font-weight: 700">None</dd><dd style="margin: 4px 0 0; font-size: 15px; line-height: 1.5">We set you up for success. The rest is up to you.</dd></div>
 </dl>
@@ -300,25 +300,61 @@ a{color:#3873AF}a:hover{color:#2A4252}
 </div>
 
 </div>
-<div id="partnership" style="background: #FFFFFF; color: #2A4252; border: 2px solid #3873AF; border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 22px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: flex-end">
-<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<div id="partnership" style="background: #FFFFFF; color: #1F3550; border: 2px solid #3873AF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 24px">
+<style>
+#partnership .pp-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:stretch}
+@media(max-width:820px){#partnership .pp-top{grid-template-columns:minmax(0,1fr)}}
+#partnership .pp-panel{background:#FFFFFF;border:1px solid #dde4ea;border-radius:16px;padding:24px}
+#partnership .pp-panel label.pp-l{font-weight:600;display:block;margin:0 0 6px;font-family:Montserrat,sans-serif;font-size:18px}
+#partnership .pp-locs{font:800 56px/1.1 Montserrat,sans-serif;color:#1F3550}
+#partnership input[type=range]{width:100%;accent-color:#FFB042;height:44px}
+#partnership .pp-note{font-size:14px;color:#4F6270;line-height:1.5}
+#partnership .pp-row{display:flex;align-items:flex-start;gap:12px;margin-top:14px}
+#partnership .pp-row input{width:22px;height:22px;accent-color:#FFB042;flex:none;margin-top:3px}
+#partnership .pp-row label{font-weight:600;font-size:16px;line-height:1.4}
+#partnership .pp-row small{display:block;color:#4F6270;font-weight:500;font-size:13.5px;margin-top:4px}
+#partnership .pp-result{background:#1F3550;color:#FFFFFF;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px}
+#partnership .pp-tag{display:inline-block;background:#FFB042;color:#1F3550;font-weight:700;font-size:14px;padding:4px 14px;border-radius:99px;align-self:flex-start}
+#partnership .pp-lbl{opacity:.85;font-size:15px}
+#partnership .pp-big{font:800 clamp(40px,6vw,64px)/1 Montserrat,sans-serif;color:#FFB042}
+#partnership .pp-lines{display:grid;grid-template-columns:1fr auto;gap:4px 18px;margin-top:10px;font-size:15.5px}
+#partnership .pp-lines span:nth-child(even){text-align:right;white-space:nowrap;font-weight:700}
+#partnership .pp-lines .sub{opacity:.75;font-size:13.5px;margin-bottom:8px;font-weight:400!important;text-align:left!important}
+#partnership .pp-lines .tot{border-top:1px solid rgba(255,255,255,.25);padding-top:10px;font-weight:700}
+#partnership .pp-rnote{font-size:13.5px;color:#c7d3dc;line-height:1.5;margin:6px 0 0}
+#partnership .pp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:700px){#partnership .pp-cards{grid-template-columns:minmax(0,1fr)}}
+#partnership .pp-card{background:#FFFFFF;border:1px solid #dde4ea;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:6px}
+#partnership .pp-card.on{border:2px solid #FFB042}
+#partnership .pp-card h4{margin:0;font:600 18px Montserrat,sans-serif}
+#partnership .pp-card .p{font:800 26px Montserrat,sans-serif;color:#3873AF;white-space:nowrap}
+#partnership .pp-card .k{font-size:14px;color:#4F6270}
+</style>
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 760px">
 <div style="font-size: 13px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: #3873AF">Gold · Done with you</div>
 <h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: 30px; font-weight: 600">Profit Growth Partnership</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.55">Everything in the Pilot, rolled out across your chain for one year. Profit Driver review with new target metrics set every 90 days. Priced by chain size, so your cost per store drops as you grow.</p>
 </div>
-<div style="text-align: right"><div style="font-size: 13px; opacity: .8">Your price per year</div><div id="ppTotal" style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 40px; line-height: 1.1; color: #3873AF">$0</div><div id="ppBand" style="font-size: 14px; opacity: .85"></div></div>
+<div class="pp-top">
+<div class="pp-panel">
+<label class="pp-l" for="ppLoc">Number of locations</label>
+<div class="pp-locs" id="ppLocOut">15</div>
+<input type="range" id="ppLoc" min="1" max="50" value="15">
+<p class="pp-note" style="margin:0">More than 50 locations? Contact us for enterprise pricing.</p>
+<div class="pp-row"><input type="checkbox" id="ppPos"><label for="ppPos">POS Connect: $99 a store a month<small>Required for Marketing Pulse and Profit Pulse, which use sales and margin data. Subject to availability for your POS system.</small></label></div>
+<p class="pp-note" style="margin:16px 0 0">Pilot graduates who sign within 14 days of their Day-90 review get the Private Brand Growth Strategy Masterclass included (a $4,997 value).</p>
 </div>
-<div style="background: #F4F6F8; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
-<label for="ppLoc" style="font-weight: 700; font-size: 16px">How many locations do you have? <span id="ppLocOut" style="color: #3873AF">15</span></label>
-<input type="range" id="ppLoc" min="1" max="50" value="15" style="width: 100%; accent-color: #3873AF">
-<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.45"><input type="checkbox" id="ppPos" style="margin-top: 4px"><span><strong>Connect POS sales data: $99 a store a month.</strong> Required for Marketing Pulse and Profit Pulse, which use sales and margin data. Subject to availability.</span></label>
-<div id="ppLines" style="display: grid; grid-template-columns: 1fr auto; gap: 6px 20px; font-size: 15px; border-top: 1px solid #E1E6EB; padding-top: 12px"></div>
+<div class="pp-result" aria-live="polite">
+<span class="pp-tag" id="ppBand"></span>
+<span class="pp-lbl">Total for one year</span>
+<div class="pp-big" id="ppTotal">$0</div>
+<div class="pp-lines" id="ppLines"></div>
+<p class="pp-rnote">GrowthPulseIQ includes Jane, your AI Growth Coach, who analyzes whatever data is connected. List price for all four modules is $496 a store a month.</p>
 </div>
-<div id="ppCards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px"></div>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4F6270">Pilot graduates who sign within 14 days of their Day-90 review get a private Brand Growth Strategy Masterclass for their leadership team. List price for GrowthPulseIQ is $500 a store a month.</p>
+</div>
+<div class="pp-cards" id="ppCards"></div>
 <dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; border-top: 1px solid #E1E6EB; padding-top: 18px">
-<div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Software</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">GrowthPulseIQ with Jane, your AI Growth Coach, in every store. Customer Pulse and Team Pulse, plus Marketing Pulse and Profit Pulse with a POS connection.</dd></div>
+<div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Software</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">GrowthPulseIQ with Jane, your AI Growth Coach, in every store. Customer Pulse and Team Pulse, plus Marketing Pulse and Profit Pulse with POS Connect.</dd></div>
 <div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Support</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">24-hour email support, a dedicated expert working alongside your team, weekly meetings and a quarterly Profit Growth Score review.</dd></div>
 <div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Guarantee</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5; font-weight: 700">Miss the agreed targets and get an extra 90 days at no cost.</dd></div>
 </dl>
@@ -332,12 +368,14 @@ function nm(b){return b.lo===1?'Up to '+b.hi+' locations':b.lo+' to '+b.hi+' loc
 function up(){
 var n=+$('ppLoc').value,pos=$('ppPos').checked,b=B.filter(function(x){return n>=x.lo&&n<=x.hi})[0];
 var a=b.adv*12,s=b.sw*12*n,i=pos?POS*12*n:0;
+var mods=pos?'GrowthPulseIQ: all 4 Pulse modules + Jane':'GrowthPulseIQ: Customer Pulse + Team Pulse + Jane';
 $('ppLocOut').textContent=n;$('ppTotal').textContent=m(a+s+i);$('ppBand').textContent='Chain size: '+nm(b);
-var r='<span>Advisory, '+m(b.adv)+' a month</span><span>'+m(a)+'</span><span>GrowthPulseIQ + Jane, '+m(b.sw)+' a store a month, '+n+' stores</span><span>'+m(s)+'</span>';
-if(pos)r+='<span>POS connection, '+m(POS)+' a store a month</span><span>'+m(i)+'</span>';
-r+='<span style="font-weight:700">Total per year</span><span style="font-weight:700">'+m(a+s+i)+'</span>';
+var r='<span>Advisory</span><span>'+m(a)+'</span><span class="sub">'+m(b.adv)+' a month</span><span></span>';
+r+='<span>'+mods+', '+n+' stores</span><span>'+m(s)+'</span><span class="sub">'+m(b.sw)+' per store, per month</span><span></span>';
+if(pos)r+='<span>POS Connect, '+n+' stores</span><span>'+m(i)+'</span><span class="sub">'+m(POS)+' per store, per month</span><span></span>';
+r+='<span class="tot">Total per year</span><span class="tot">'+m(a+s+i)+'</span>';
 $('ppLines').innerHTML=r;
-$('ppCards').innerHTML=B.map(function(x){var on=x===b;return '<div style="border-radius:12px;padding:18px;border:'+(on?'2px solid #FFB042;background:#FFF7EA':'1px solid #E1E6EB;background:#FFFFFF')+'"><div style="font-family:Montserrat,sans-serif;font-weight:600;font-size:17px;margin-bottom:8px">'+nm(x)+'</div><div style="font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#3873AF">Advisory</div><div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:24px">'+m(x.adv)+'/mo</div><div style="font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#3873AF;margin-top:8px">GrowthPulseIQ + Jane</div><div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:24px">'+m(x.sw)+'</div><div style="font-size:13px;opacity:.8">per store, per month</div></div>'}).join('');
+$('ppCards').innerHTML=B.map(function(x){return '<div class="pp-card'+(x===b?' on':'')+'"><h4>'+nm(x)+'</h4><span class="k">Advisory</span><span class="p">'+m(x.adv)+'/mo</span><span class="k">GrowthPulseIQ + Jane</span><span class="p">'+m(x.sw)+'</span><span class="k">per store, per month</span></div>'}).join('');
 }
 $('ppLoc').addEventListener('input',up);$('ppPos').addEventListener('change',up);up();
 })();

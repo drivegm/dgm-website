@@ -114,7 +114,7 @@ window.DGM_FORMS_HOOK = window.DGM_FORMS_HOOK || 'https://hooks.zapier.com/hooks
 </div>
 </sc-for>
 </div>
-<figcaption style="background: #FCE3E3; padding: 14px 20px; font-size: 14px; font-weight: 600"><b style="color: #A42E2E">Fix first:</b> Employee Accountability, Marketing ROI and Performance Intelligence.</figcaption>
+<figcaption style="background: #FCE3E3; padding: 14px 20px; font-size: 14px; font-weight: 600"><b style="color: #A42E2E">Fix first:</b> Team Accountability, Marketing ROI and Performance Intelligence.</figcaption>
 </figure>
 </div>
 </section>
@@ -150,7 +150,7 @@ window.DGM_FORMS_HOOK = window.DGM_FORMS_HOOK || 'https://hooks.zapier.com/hooks
 <h2 style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: clamp(30px, 3.8vw, 44px); line-height: 1.12; letter-spacing: -.01em; font-weight: 600">The 8 Profit Drivers behind every sale and every margin point</h2>
 <p style="margin: 0; font-size: 19px; color: #4F6270">Your Profit Growth Score rates your chain on each of the 8 Profit Drivers, so you can see where your biggest opportunity for more profitable growth lies.</p>
 </div>
-<img src="/_blob/8e70b2d0b03c234e377077b5b3e4afe7" alt="The 8 drivers of profitable growth: Customer Experience, Customer Engagement, Employee Experience, Employee Accountability, Personalized Marketing, Marketing ROI, Team Productivity and Performance Intelligence" style="display: block; width: 100%; max-width: 768px; height: auto; border-radius: 14px; box-shadow: 0 24px 50px -30px rgba(42,66,82,.5)">
+<img src="/_blob/8e70b2d0b03c234e377077b5b3e4afe7" alt="The 8 drivers of profitable growth: Customer Experience, Customer Engagement, Team Experience, Team Accountability, Promotions Personalization, Marketing ROI, Team Productivity and Performance Intelligence" style="display: block; width: 100%; max-width: 768px; height: auto; border-radius: 14px; box-shadow: 0 24px 50px -30px rgba(42,66,82,.5)">
 </div>
 </section>
 
@@ -297,8 +297,8 @@ class Component extends DCLogic {
     var CONNECT = '#FFB042', ENGAGE = '#8DC63F', PERSONALIZE = '#13C4E4', OPTIMIZE = '#3873AF';
     var rows = [
       ['Customer Experience', 6, CONNECT], ['Customer Engagement', 6, CONNECT],
-      ['Employee Experience', 6, ENGAGE], ['Employee Accountability', 2, ENGAGE, true],
-      ['Personalized Marketing', 6, PERSONALIZE], ['Marketing ROI', 2, PERSONALIZE, true],
+      ['Team Experience', 6, ENGAGE], ['Team Accountability', 2, ENGAGE, true],
+      ['Promotions Personalization', 6, PERSONALIZE], ['Marketing ROI', 2, PERSONALIZE, true],
       ['Team Productivity', 4, OPTIMIZE], ['Performance Intelligence', 2, OPTIMIZE, true]
     ].map(function (r) {
       return { name: r[0], score: r[1] + ' / 10', width: (r[1] * 10) + '%', color: r[2], leak: !!r[3] };
@@ -315,8 +315,8 @@ class Component extends DCLogic {
       ],
       areas: [
         { label: 'C: Connect with your customers', color: CONNECT, d1: 'Customer Experience', s1: "We have a deep understanding of our customers' needs and consistently deliver what they want.", d2: 'Customer Engagement', s2: 'Our customers engage with our communications, and we have a growing loyalty base who take part in offers.' },
-        { label: 'A: Activate your teams', color: ENGAGE, d1: 'Employee Experience', s1: 'We take regular team pulse checks, and our employee experience is above industry average.', d2: 'Employee Accountability', s2: 'We actively engage team members in improving the workplace and offer individualized training so they grow.' },
-        { label: 'L: Lift sales with personalized offers', color: PERSONALIZE, d1: 'Personalized Marketing', s1: 'We segment customers by value and send personalized promotions that predictably increase visits, spend and lifetime value.', d2: 'Marketing ROI', s2: 'We track sales lift and ROI for every promotion, and know how to get the most net sales and margin from our marketing spend.' },
+        { label: 'A: Activate your teams', color: ENGAGE, d1: 'Team Experience', s1: 'We take regular team pulse checks, and our employee experience is above industry average.', d2: 'Team Accountability', s2: 'We actively engage team members in improving the workplace and offer individualized training so they grow.' },
+        { label: 'L: Lift sales with personalized offers', color: PERSONALIZE, d1: 'Promotions Personalization', s1: 'We segment customers by value and send personalized promotions that predictably increase visits, spend and lifetime value.', d2: 'Marketing ROI', s2: 'We track sales lift and ROI for every promotion, and know how to get the most net sales and margin from our marketing spend.' },
         { label: 'E: Expand your margins', color: OPTIMIZE, d1: 'Team Productivity', s1: 'We benchmark team performance, and get KPI alerts with recommended actions to improve sales and profits.', d2: 'Performance Intelligence', s2: 'We continuously adapt and improve operations with AI-assisted customer service, team development and performance intelligence.' }
       ],
       calc: [

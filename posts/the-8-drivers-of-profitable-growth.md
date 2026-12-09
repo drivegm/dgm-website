@@ -41,9 +41,9 @@ The last four steps are supported by the 8 Profit Drivers:
 
 - **Customer Experience.** How consistently do you deliver your brand promise across every customer touchpoint?
 - **Customer Engagement.** How well do you build lasting relationships that increase loyalty, repeat visits, and customer lifetime value?
-- **Employee Experience.** How well do you create a workplace where employees feel supported, respected, and equipped to succeed?
-- **Employee Accountability.** How effectively do you create a culture where employees take ownership of improving both the customer experience and the workplace experience?
-- **Personalized Marketing.** How effectively do you tailor communications, promotions, and offers to what different customer groups value most?
+- **Team Experience.** How well do you create a workplace where employees feel supported, respected, and equipped to succeed?
+- **Team Accountability.** How effectively do you create a culture where employees take ownership of improving both the customer experience and the workplace experience?
+- **Promotions Personalization.** How effectively do you tailor communications, promotions, and offers to what different customer groups value most?
 - **Marketing ROI.** How well do you measure the contribution each marketing campaign makes to sales, margins, and profitable growth?
 - **Team Productivity.** How effectively do you give every store the visibility, tools, and support needed to perform at its best?
 - **Performance Intelligence.** How effectively do you use AI intelligence to identify trends, prioritize opportunities, and recommend actions most likely to accelerate profitable growth?

@@ -72,7 +72,7 @@ a{color:#3873AF}a:hover{color:#2A4252}
 </div>
 </sc-for>
 </div>
-<figcaption style="background: #FCE3E3; padding: 14px 20px; font-size: 14px; font-weight: 600"><b style="color: #A42E2E">Fix first:</b> Employee Accountability, Marketing ROI and Performance Intelligence.</figcaption>
+<figcaption style="background: #FCE3E3; padding: 14px 20px; font-size: 14px; font-weight: 600"><b style="color: #A42E2E">Fix first:</b> Team Accountability, Marketing ROI and Performance Intelligence.</figcaption>
 </figure>
 </div>
 </section>
@@ -401,8 +401,8 @@ class Component extends DCLogic {
     var CONNECT = '#FFB042', ENGAGE = '#8DC63F', PERSONALIZE = '#13C4E4', OPTIMIZE = '#3873AF', RED = '#EC4E4E', GREY = '#B8C4CD';
     var rows = [
       ['Customer Experience', 6, CONNECT], ['Customer Engagement', 6, CONNECT],
-      ['Employee Experience', 6, ENGAGE], ['Employee Accountability', 2, ENGAGE, true],
-      ['Personalized Marketing', 6, PERSONALIZE], ['Marketing ROI', 2, PERSONALIZE, true],
+      ['Team Experience', 6, ENGAGE], ['Team Accountability', 2, ENGAGE, true],
+      ['Promotions Personalization', 6, PERSONALIZE], ['Marketing ROI', 2, PERSONALIZE, true],
       ['Team Productivity', 4, OPTIMIZE], ['Performance Intelligence', 2, OPTIMIZE, true]
     ].map(function (r) {
       return { name: r[0], score: r[1] + ' / 10', width: (r[1] * 10) + '%', color: r[2], leak: !!r[3] };
@@ -414,14 +414,14 @@ class Component extends DCLogic {
       stats: [
         { value: '150%', label: 'Higher NPS scores', driver: 'Customer Experience', leads: 'more repeat visits and more referrals.', color: CONNECT },
         { value: '20-25%', label: 'More 5-star reviews', driver: 'Customer Experience', leads: 'new customers who choose you over the store down the road.', color: CONNECT },
-        { value: '25-35%', label: 'Higher offer engagement', driver: 'Personalized Marketing', leads: 'more sales without deeper discounts.', color: PERSONALIZE },
+        { value: '25-35%', label: 'Higher offer engagement', driver: 'Promotions Personalization', leads: 'more sales without deeper discounts.', color: PERSONALIZE },
         { value: '12-25%', label: 'More loyalty engagement', driver: 'Customer Engagement', leads: 'more visits and spend from the customers you already have.', color: ENGAGE }
       ],
       pains: [
-        { title: 'Why do some of our stores outperform others?', body: "As you've grown, it's harder to get every location to deliver the same service and the same numbers. You find out a store has slipped when it's already in the sales and margin.", drivers: 'Performance Intelligence, Employee Accountability' },
-        { title: 'How do we discount less and get more sales from our existing customers?', body: "You know there's room to lift visit frequency and spend from your regulars, but not which actions will move it, or how to do it without deeper discounts.", drivers: 'Customer Engagement, Personalized Marketing' },
+        { title: 'Why do some of our stores outperform others?', body: "As you've grown, it's harder to get every location to deliver the same service and the same numbers. You find out a store has slipped when it's already in the sales and margin.", drivers: 'Performance Intelligence, Team Accountability' },
+        { title: 'How do we discount less and get more sales from our existing customers?', body: "You know there's room to lift visit frequency and spend from your regulars, but not which actions will move it, or how to do it without deeper discounts.", drivers: 'Customer Engagement, Promotions Personalization' },
         { title: 'Sales are trending up. Margins are heading down. How can we fix this?', body: "Wages, inventory and promotions keep climbing. You can see the margin shrinking but not where it's leaking, or how you compare to similar chains.", drivers: 'Team Productivity, Marketing ROI' },
-        { title: 'We cut hours to protect margin. Now we have a revolving door of frontline turnover.', body: 'Fewer hours means longer lines and fewer sales. Then good people leave, and managers spend their week filling schedules and training new hires.', drivers: 'Employee Experience, Team Productivity' },
+        { title: 'We cut hours to protect margin. Now we have a revolving door of frontline turnover.', body: 'Fewer hours means longer lines and fewer sales. Then good people leave, and managers spend their week filling schedules and training new hires.', drivers: 'Team Experience, Team Productivity' },
         { title: 'Our managers spend more time analyzing numbers than coaching their teams.', body: "Your POS, your schedules and your feedback don't talk to each other, so reporting is manual and problems show up weeks late.", drivers: 'Performance Intelligence, Team Productivity' },
         { title: "Everyone's selling AI. Will it actually improve our bottom line?", body: "We've heard the pitches. Before we spend on another tool, we want to see it work in a business like ours, with a clear return on what we put in.", drivers: 'Performance Intelligence, Team Productivity' }
       ],
@@ -432,7 +432,7 @@ class Component extends DCLogic {
         { when: 'Quarter end', what: 'P&L sales and margin targets missed', color: RED }
       ],
       early: [
-        { when: 'Week 1', what: 'The drop in Employee Experience gets flagged. Staff stay', color: '#3873AF' },
+        { when: 'Week 1', what: 'The drop in Team Experience gets flagged. Staff stay', color: '#3873AF' },
         { when: 'Week 4', what: 'Store manager gets training recommendations. Regulars stay', color: '#3873AF' },
         { when: 'Week 8', what: 'The team is enthusiastic and engaged. Productivity improves', color: '#3873AF' },
         { when: 'Quarter end', what: 'Sales and margin targets hit', color: '#8DC63F' }
@@ -461,8 +461,8 @@ class Component extends DCLogic {
       ],
       quads: [
         { area: 'Customers', color: CONNECT, d1: 'Customer Experience', m1: "Why customers come back, or don't", d2: 'Customer Engagement', m2: 'Selling more to the customers you already have' },
-        { area: 'Employees', color: ENGAGE, d1: 'Employee Experience', m1: 'Keeping good people without burning out your managers', d2: 'Employee Accountability', m2: "Standards that hold in every store, not just the one you're standing in" },
-        { area: 'Marketing', color: PERSONALIZE, d1: 'Personalized Marketing', m1: 'Offers that bring regulars back without deep discounts', d2: 'Marketing ROI', m2: 'Knowing which promotions actually paid for themselves' },
+        { area: 'Employees', color: ENGAGE, d1: 'Team Experience', m1: 'Keeping good people without burning out your managers', d2: 'Team Accountability', m2: "Standards that hold in every store, not just the one you're standing in" },
+        { area: 'Marketing', color: PERSONALIZE, d1: 'Promotions Personalization', m1: 'Offers that bring regulars back without deep discounts', d2: 'Marketing ROI', m2: 'Knowing which promotions actually paid for themselves' },
         { area: 'Operations', color: OPTIMIZE, d1: 'Team Productivity', m1: 'Labour hours that turn into sales, not busywork', d2: 'Performance Intelligence', m2: 'One view of every store, in days, not at month-end' }
       ],
       examples: [

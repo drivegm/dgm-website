@@ -53,4 +53,4 @@ Find one suggestion a month you can implement and announce it to the team. Let t
 
 Reward excellence. Give shout-outs to team members with outstanding performance. Acknowledge exemplary behaviours that reflect the company's core values. It may be an innovative idea, or staying late to help a customer or team member. Perhaps it's a community initiative or a charitable contribution.
 
-[Get your free Profit Growth Score](Score.dc.html) to see how your Employee Experience and Employee Accountability drivers compare.
+[Get your free Profit Growth Score](Score.dc.html) to see how your Team Experience and Team Accountability drivers compare.

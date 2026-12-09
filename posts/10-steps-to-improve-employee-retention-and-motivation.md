@@ -29,4 +29,4 @@ Provide digital coaching with recommended actions. Make it easy for them to reac
 
 **10. Be patient.** Changing human behaviour takes time and can be challenging. As human beings, we prefer the status quo and can feel threatened by change. Introduce change gradually, one step at a time. Start with weekly team performance feedback rather than individual performance feedback. Make sure you're building a culture where it's safe to contribute. Show your teams that all feedback is good feedback and there are no repercussions for being honest about what needs to improve.
 
-[Get your free Profit Growth Score](Score.dc.html) to see how your Employee Experience and Employee Accountability drivers compare.
+[Get your free Profit Growth Score](Score.dc.html) to see how your Team Experience and Team Accountability drivers compare.

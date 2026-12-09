@@ -29,4 +29,4 @@ Engaging, acknowledging and collaborating with frontline employees to streamline
 
 Brands that put relationships first find it much easier to attract and keep talent, optimize productivity and ultimately earn higher than industry-average profitability.
 
-How strong is your workplace culture? Our free Profit Growth Score rates your business on Employee Experience and Employee Accountability, along with the other 6 Profit Drivers. [Get your free Profit Growth Score](Score.dc.html).
+How strong is your workplace culture? Our free Profit Growth Score rates your business on Team Experience and Team Accountability, along with the other 6 Profit Drivers. [Get your free Profit Growth Score](Score.dc.html).

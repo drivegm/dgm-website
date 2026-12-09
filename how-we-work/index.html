@@ -299,42 +299,50 @@ a{color:#3873AF}a:hover{color:#2A4252}
 </dl>
 </div>
 
-<div style="position: relative; background: #FFFFFF; color: #2A4252; border: 1px solid #E1E6EB; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-
-<div style="font-size: 13px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: #3873AF">Gold · Done with you</div>
-<h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: 28px; font-weight: 600">Profit Growth Partnership</h3>
-<div style="display: flex; flex-direction: column; gap: 2px">
-<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 34px; line-height: 1; color: #3873AF">From $3,995/mo</span>
-<span style="font-size: 14px; opacity: .85">1-year partnership, up to 50 locations, priced by chain size</span>
 </div>
-<p style="margin: 0; font-size: 16px; line-height: 1.55">Everything in the Pilot, rolled out across your chain for one year. Profit Driver review with new target metrics set every 90 days. Advisory: up to 15 locations $3,995 a month; 16 to 25, $5,995; 26 to 50, $7,995.</p>
-<p style="margin: -6px 0 0; font-size: 13.5px; line-height: 1.5; opacity: .85">Pilot graduates who sign within 14 days of their Day-90 review get a private Brand Growth Strategy Masterclass for their leadership team.</p>
-<dl style="margin: 4px 0 0; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #E1E6EB; padding-top: 16px">
-<div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Software</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">GrowthPulseIQ with Jane, per store, per month: $350 up to 15 locations, $315 for 16 to 25, $280 for 26 to 50. POS integration $99 per store, per month, required for Marketing Pulse and Profit Pulse, subject to availability.</dd></div>
+<div id="partnership" style="background: #FFFFFF; color: #2A4252; border: 2px solid #3873AF; border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<div style="font-size: 13px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: #3873AF">Gold · Done with you</div>
+<h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: 30px; font-weight: 600">Profit Growth Partnership</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55">Everything in the Pilot, rolled out across your chain for one year. Profit Driver review with new target metrics set every 90 days. Priced by chain size, so your cost per store drops as you grow.</p>
+</div>
+<div style="text-align: right"><div style="font-size: 13px; opacity: .8">Your price per year</div><div id="ppTotal" style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 40px; line-height: 1.1; color: #3873AF">$0</div><div id="ppBand" style="font-size: 14px; opacity: .85"></div></div>
+</div>
+<div style="background: #F4F6F8; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<label for="ppLoc" style="font-weight: 700; font-size: 16px">How many locations do you have? <span id="ppLocOut" style="color: #3873AF">15</span></label>
+<input type="range" id="ppLoc" min="1" max="50" value="15" style="width: 100%; accent-color: #3873AF">
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.45"><input type="checkbox" id="ppPos" style="margin-top: 4px"><span><strong>Connect POS sales data: $99 a store a month.</strong> Required for Marketing Pulse and Profit Pulse, which use sales and margin data. Subject to availability.</span></label>
+<div id="ppLines" style="display: grid; grid-template-columns: 1fr auto; gap: 6px 20px; font-size: 15px; border-top: 1px solid #E1E6EB; padding-top: 12px"></div>
+</div>
+<div id="ppCards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px"></div>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4F6270">Pilot graduates who sign within 14 days of their Day-90 review get a private Brand Growth Strategy Masterclass for their leadership team. List price for GrowthPulseIQ is $500 a store a month.</p>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; border-top: 1px solid #E1E6EB; padding-top: 18px">
+<div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Software</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">GrowthPulseIQ with Jane, your AI Growth Coach, in every store. Customer Pulse and Team Pulse, plus Marketing Pulse and Profit Pulse with a POS connection.</dd></div>
 <div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Support</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">24-hour email support, a dedicated expert working alongside your team, weekly meetings and a quarterly Profit Growth Score review.</dd></div>
 <div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Guarantee</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5; font-weight: 700">Miss the agreed targets and get an extra 90 days at no cost.</dd></div>
 </dl>
 </div>
-
-<div style="position: relative; background: #FFFFFF; color: #2A4252; border: 1px solid #E1E6EB; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-
-<div style="font-size: 13px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: #3873AF">Platinum · Done with you</div>
-<h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: 28px; font-weight: 600">Enterprise Profit Growth Partnership</h3>
-<div style="display: flex; flex-direction: column; gap: 2px">
-<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 34px; line-height: 1; color: #3873AF">Quoted on request</span>
-<span style="font-size: 14px; opacity: .85">For chains with more than 50 locations</span>
-</div>
-<p style="margin: 0; font-size: 16px; line-height: 1.55">Everything in the Partnership, with a weekly implementation call, store rollout support and a one-year membership in the Retail Executive Inner Circle. Change management consulting for your head office is available as an add-on.</p>
-
-<dl style="margin: 4px 0 0; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #E1E6EB; padding-top: 16px">
-<div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Software</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">GrowthPulseIQ with Jane and POS integration, quoted by chain size.</dd></div>
-<div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Support</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5">A direct line to a dedicated expert working alongside your head office team and a weekly implementation call.</dd></div>
-<div><dt style="font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: #3873AF">Guarantee</dt><dd style="margin: 2px 0 0; font-size: 15px; line-height: 1.5; font-weight: 700">Miss the agreed targets and get an extra 90 days at no cost.</dd></div>
-</dl>
-</div>
-
-</div>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.55; color: #4F6270">The Marketing ROI Manager and The Growth Coach are subject to the availability of a POS integration. If your POS is a legacy system and we can't build an interface, we will let you know before you sign. AI is subject to usage caps.</p>
+<script>
+(function(){
+var B=[{lo:1,hi:15,adv:3995,sw:350},{lo:16,hi:25,adv:5995,sw:315},{lo:26,hi:50,adv:7995,sw:280}],POS=99;
+function $(i){return document.getElementById(i)}
+function m(n){return '$'+Math.round(n).toLocaleString('en-US')}
+function nm(b){return b.lo===1?'Up to '+b.hi+' locations':b.lo+' to '+b.hi+' locations'}
+function up(){
+var n=+$('ppLoc').value,pos=$('ppPos').checked,b=B.filter(function(x){return n>=x.lo&&n<=x.hi})[0];
+var a=b.adv*12,s=b.sw*12*n,i=pos?POS*12*n:0;
+$('ppLocOut').textContent=n;$('ppTotal').textContent=m(a+s+i);$('ppBand').textContent='Chain size: '+nm(b);
+var r='<span>Advisory, '+m(b.adv)+' a month</span><span>'+m(a)+'</span><span>GrowthPulseIQ + Jane, '+m(b.sw)+' a store a month, '+n+' stores</span><span>'+m(s)+'</span>';
+if(pos)r+='<span>POS connection, '+m(POS)+' a store a month</span><span>'+m(i)+'</span>';
+r+='<span style="font-weight:700">Total per year</span><span style="font-weight:700">'+m(a+s+i)+'</span>';
+$('ppLines').innerHTML=r;
+$('ppCards').innerHTML=B.map(function(x){var on=x===b;return '<div style="border-radius:12px;padding:18px;border:'+(on?'2px solid #FFB042;background:#FFF7EA':'1px solid #E1E6EB;background:#FFFFFF')+'"><div style="font-family:Montserrat,sans-serif;font-weight:600;font-size:17px;margin-bottom:8px">'+nm(x)+'</div><div style="font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#3873AF">Advisory</div><div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:24px">'+m(x.adv)+'/mo</div><div style="font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#3873AF;margin-top:8px">GrowthPulseIQ + Jane</div><div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:24px">'+m(x.sw)+'</div><div style="font-size:13px;opacity:.8">per store, per month</div></div>'}).join('');
+}
+$('ppLoc').addEventListener('input',up);$('ppPos').addEventListener('change',up);up();
+})();
+</script>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.55; color: #4F6270">Marketing Pulse and Profit Pulse need a POS connection ($99 a store a month). If your POS is a legacy system and we can't build an interface, we'll tell you before you sign. AI is subject to usage caps. <strong style="color: #2A4252">Enterprise pricing for 50+ locations:</strong> <a href="https://calendly.com/ddubberley/lets-talk-growth" style="color: #3873AF; font-weight: 700">contact us</a>.</p>
 </div>
 </section>
 

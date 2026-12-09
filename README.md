@@ -8,7 +8,7 @@ The Drive Growth Management website, published with GitHub Pages.
 |---|---|
 | `index.html` | Homepage |
 | `profit-growth-score/index.html` | Profit Growth Score landing page |
-| `brand-growth-strategy/index.html` | Profit Growth Strategy Masterclass page (replaces drivecx.com/brand-growth-strategy) |
+| `brand-growth-strategy/index.html` | Brand Growth Strategy Masterclass page (replaces drivecx.com/brand-growth-strategy) |
 | `free-resources/index.html` | Free Growth Resources hub: SCALE steps + 4 tiles (Blogs, Videos, Profit Growth Resources, Academy). Landing page for the book QR (drivecx.com/xm-resources.com redirects here) |
 | `free-resources/toolkit/index.html` | Profit Growth Resources: free tools by SCALE step (replaces drivecx.com/rgm-tools) |
 | `academy/index.html` | DGM Profit Growth Academy, members only (replaces drivecx.com/academy). Gate with Cloudflare Access on `/academy/*` |

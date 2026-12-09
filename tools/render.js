@@ -55,8 +55,8 @@ const pages = {
   },
   'Brand.dc.html': {
     out: 'brand-growth-strategy/index.html', depth: 1,
-    title: 'Profit Growth Strategy Masterclass | Compete on Customer Care, Not Price | Drive Growth Management',
-    description: 'A half-day intensive for owners of multi-unit pharmacy, retail and service chains. Build your Profit Growth Strategy and compete on customer care, not price.',
+    title: 'Brand Growth Strategy Masterclass | Compete on Customer Care, Not Price | Drive Growth Management',
+    description: 'A half-day intensive for owners of multi-unit pharmacy, retail and service chains. Build your Brand Growth Strategy and compete on customer care, not price.',
   },
   'Blog.dc.html': {
     out: 'blog/index.html', depth: 1,

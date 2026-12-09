@@ -15,7 +15,7 @@ After working with multi-location retailers for many years, I've found that sust
 
 ## The 5 Steps of the SCALE Method
 
-### S. Set your Profit Growth Strategy
+### S. Set your Brand Growth Strategy
 
 Know why customers choose you over the store down the road, and put everything into making that stronger. It guides where you innovate and where you spend.
 
